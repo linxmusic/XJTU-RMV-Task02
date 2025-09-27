@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/linx/Code/Task_02/build",
+  "command": "/usr/bin/g++  -isystem /usr/include/opencv4 -g -std=gnu++11 -o CMakeFiles/main.dir/src/main.cpp.o -c /home/linx/Code/Task_02/src/main.cpp",
+  "file": "/home/linx/Code/Task_02/src/main.cpp"
+}
+]

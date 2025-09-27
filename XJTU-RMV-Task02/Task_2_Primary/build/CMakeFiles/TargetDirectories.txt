@@ -1,0 +1,3 @@
+/home/linx/Code/Task_2/build/CMakeFiles/main.dir
+/home/linx/Code/Task_2/build/CMakeFiles/edit_cache.dir
+/home/linx/Code/Task_2/build/CMakeFiles/rebuild_cache.dir
